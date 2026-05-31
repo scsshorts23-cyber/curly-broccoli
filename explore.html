@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Explore Businesses | Lahore Weddings</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">Lahore Weddings</a>
+            <ul class="nav-links">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="explore.html?cat=shadi_halls" class="nav-link">Shadi Halls</a></li>
+                <li><a href="explore.html?cat=catering" class="nav-link">Catering</a></li>
+                <li><a href="explore.html?cat=decor_tents" class="nav-link">Decor & Tents</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main style="padding-top: 120px;">
+        <section class="section">
+            <div class="container">
+                <div style="display: flex; justify-content: space-between; align-items: flex-end; margin-bottom: 40px; flex-wrap: wrap; gap: 20px;">
+                    <div>
+                        <h1 id="explore-title" style="font-size: 3rem; margin-bottom: 10px;">Explore All</h1>
+                        <p id="explore-desc" style="color: var(--text-secondary);">Browse the best wedding services in Lahore.</p>
+                    </div>
+                    <div style="display: flex; gap: 15px; flex-wrap: wrap;">
+                        <input type="text" id="search-bar" class="search-input" placeholder="Search by name..." style="border: 1px solid #ddd; height: 45px; min-width: 250px;">
+                        <select id="category-filter" style="padding: 0 15px; border-radius: 50px; border: 1px solid #ddd; height: 45px; background: white; cursor: pointer; outline: none;">
+                            <option value="all">All Categories</option>
+                            <option value="shadi_halls">Shadi Halls</option>
+                            <option value="catering">Catering</option>
+                            <option value="decor_tents">Decor & Tents</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="business-grid" id="explore-grid">
+                    <!-- Dynamic Content -->
+                </div>
+
+                <div id="no-results" style="display: none; text-align: center; padding: 100px 0;">
+                    <h3 style="font-size: 2rem; color: var(--text-muted);">No businesses found matching your criteria.</h3>
+                    <p style="margin-top: 10px;">Try searching for something else or changing the category filter.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="section" style="background-color: var(--charcoal); color: var(--white);">
+        <div class="container">
+            <div style="text-align: center; opacity: 0.5; font-size: 0.9rem;">
+                &copy; 2026 Lahore Wedding Directory. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <script type="module" src="js/explore.js"></script>
+</body>
+</html>

@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lahore Wedding Services | Premium Business Directory</title>
+    <meta name="description" content="Explore the finest Shadi Halls, Catering, and Decor services in Lahore. Find top-rated wedding professionals for your big day.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">Lahore Weddings</a>
+            <ul class="nav-links">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="explore.html?cat=shadi_halls" class="nav-link">Shadi Halls</a></li>
+                <li><a href="explore.html?cat=catering" class="nav-link">Catering</a></li>
+                <li><a href="explore.html?cat=decor_tents" class="nav-link">Decor & Tents</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="container hero-content">
+            <h1>Celebrate in Grandeur</h1>
+            <p>Discover Lahore's most prestigious wedding venues and services at your fingertips.</p>
+            <form class="search-container" action="explore.html">
+                <input type="text" name="q" class="search-input" placeholder="Search for venues, catering or decor...">
+                <button type="submit" class="search-btn">Search</button>
+            </form>
+        </div>
+    </header>
+
+    <main>
+        <section class="section">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Explore Categories</h2>
+                    <p>Tailored selections for every aspect of your wedding planning journey.</p>
+                </div>
+                <div class="category-grid">
+                    <a href="explore.html?cat=shadi_halls" class="category-card">
+                        <img src="https://images.unsplash.com/photo-1519167758481-83f550bb49b3?auto=format&fit=crop&q=80&w=800" alt="Shadi Halls">
+                        <div class="category-overlay">
+                            <h3>Shadi Halls & Marquees</h3>
+                            <p>Grand venues for unforgettable moments</p>
+                        </div>
+                    </a>
+                    <a href="explore.html?cat=catering" class="category-card">
+                        <img src="https://images.unsplash.com/photo-1555244162-803834f70033?auto=format&fit=crop&q=80&w=800" alt="Catering">
+                        <div class="category-overlay">
+                            <h3>Premium Catering</h3>
+                            <p>Exquisite culinary experiences</p>
+                        </div>
+                    </a>
+                    <a href="explore.html?cat=decor_tents" class="category-card">
+                        <img src="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&q=80&w=800" alt="Decor">
+                        <div class="category-overlay">
+                            <h3>Decor & Tents</h3>
+                            <p>Artistic setups and royal marquee vibes</p>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" style="background-color: var(--white);">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Top Rated in Lahore</h2>
+                    <p>Handpicked businesses known for their excellence and reliability.</p>
+                </div>
+                <div class="business-grid" id="top-rated-grid">
+                    <!-- Dynamic Content -->
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="section" style="background-color: var(--charcoal); color: var(--white);">
+        <div class="container">
+            <div style="display: flex; justify-content: space-between; align-items: flex-start; flex-wrap: wrap; gap: 40px;">
+                <div style="max-width: 300px;">
+                    <h2 style="color: var(--gold-primary); margin-bottom: 20px;">Lahore Weddings</h2>
+                    <p style="opacity: 0.7;">The definitive directory for luxury wedding services in the heart of Pakistan.</p>
+                </div>
+                <div>
+                    <h4 style="color: var(--white); margin-bottom: 20px;">Quick Links</h4>
+                    <ul style="opacity: 0.7; display: flex; flex-direction: column; gap: 10px;">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="explore.html">Explore All</a></li>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 style="color: var(--white); margin-bottom: 20px;">Contact Us</h4>
+                    <p style="opacity: 0.7;">Email: info@lahoreweddings.com<br>Phone: +92 300 1234567</p>
+                </div>
+            </div>
+            <div style="margin-top: 60px; padding-top: 20px; border-top: 1px solid rgba(255,255,255,0.1); text-align: center; opacity: 0.5; font-size: 0.9rem;">
+                &copy; 2026 Lahore Wedding Directory. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <script type="module" src="js/main.js"></script>
+</body>
+</html>

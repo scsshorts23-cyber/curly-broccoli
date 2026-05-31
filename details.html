@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Business Details | Lahore Weddings</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .details-header {
+            position: relative;
+            height: 60vh;
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            align-items: flex-end;
+            padding-bottom: 60px;
+        }
+        .details-header::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(transparent, rgba(0,0,0,0.8));
+        }
+        .details-content {
+            margin-top: -100px;
+            position: relative;
+            z-index: 10;
+        }
+        .details-card {
+            background: var(--white);
+            border-radius: var(--radius-lg);
+            padding: 50px;
+            box-shadow: var(--shadow-heavy);
+        }
+        .contact-info {
+            background: var(--off-white);
+            padding: 30px;
+            border-radius: var(--radius-md);
+            margin-top: 30px;
+        }
+        .review-form {
+            margin-top: 60px;
+            padding-top: 60px;
+            border-top: 1px solid #eee;
+        }
+        .form-group {
+            margin-bottom: 20px;
+        }
+        .form-label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 600;
+        }
+        .form-control {
+            width: 100%;
+            padding: 12px 15px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            font-family: inherit;
+        }
+        .btn-submit {
+            background: var(--gold-primary);
+            color: var(--white);
+            border: none;
+            padding: 12px 30px;
+            border-radius: 50px;
+            cursor: pointer;
+            font-weight: 600;
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">Lahore Weddings</a>
+            <ul class="nav-links">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="explore.html" class="nav-link">Explore</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div id="details-view">
+        <div id="header-bg" class="details-header">
+            <div class="container" style="color: white; position: relative;">
+                <span id="det-tag" class="business-tag" style="background: var(--gold-primary); color: white;">Category</span>
+                <h1 id="det-name" style="font-size: 4rem; color: white;">Business Name</h1>
+            </div>
+        </div>
+
+        <main class="container details-content">
+            <div class="details-card">
+                <div style="display: flex; justify-content: space-between; align-items: flex-start; flex-wrap: wrap; gap: 30px;">
+                    <div style="flex: 2; min-width: 300px;">
+                        <h2>About the Service</h2>
+                        <p id="det-desc" style="font-size: 1.1rem; color: var(--text-secondary); margin-top: 20px; line-height: 1.8;">
+                            Loading description...
+                        </p>
+                        
+                        <div class="review-form">
+                            <h3>Leave a Review</h3>
+                            <p style="margin-bottom: 20px; color: var(--text-secondary);">Share your experience with this business.</p>
+                            <form id="feedback-form">
+                                <div class="form-group">
+                                    <label class="form-label">Your Name</label>
+                                    <input type="text" class="form-control" required placeholder="Enter your name">
+                                </div>
+                                <div class="form-group">
+                                    <label class="form-label">Review</label>
+                                    <textarea class="form-control" rows="4" required placeholder="Write your feedback here..."></textarea>
+                                </div>
+                                <button type="submit" class="btn-submit">Submit Review</button>
+                            </form>
+                            <div id="form-success" style="display: none; background: #dcfce7; color: #166534; padding: 15px; border-radius: 8px; margin-top: 20px;">
+                                Thank you! Your review has been submitted for approval.
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div style="flex: 1; min-width: 300px;">
+                        <div class="contact-info">
+                            <h3 style="margin-bottom: 20px;">Contact Information</h3>
+                            <p style="margin-bottom: 10px;"><strong>Rating:</strong> ★ <span id="det-rating">0.0</span> (<span id="det-reviews">0</span> reviews)</p>
+                            <p style="margin-bottom: 10px;"><strong>Address:</strong> <span id="det-address">Loading...</span></p>
+                            <p style="margin-bottom: 25px;"><strong>Phone:</strong> <span id="det-phone">Loading...</span></p>
+                            
+                            <a id="det-map" href="#" target="_blank" class="btn-submit" style="display: block; text-align: center; text-decoration: none;">View on Google Maps</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <footer class="section" style="background-color: var(--charcoal); color: var(--white); margin-top: 100px;">
+        <div class="container" style="text-align: center; opacity: 0.5;">
+            &copy; 2026 Lahore Wedding Directory. All rights reserved.
+        </div>
+    </footer>
+
+    <script type="module" src="js/details.js"></script>
+</body>
+</html>
